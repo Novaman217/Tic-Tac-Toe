@@ -10,7 +10,7 @@ interface GameProps {
 export function Game({ onRecordResult }: GameProps) {
   const [board, setBoard] = useState<SquareValue[]>(Array(9).fill(null));
   const [xIsNext, setXIsNext] = useState<boolean>(true);
-  const [playerX, setPlayerX] = useState<string>('Dashon');
+  const [playerX, setPlayerX] = useState<string>('Player 1');
   const [playerO, setPlayerO] = useState<string>('Player 2');
   const [roundRecorded, setRoundRecorded] = useState<boolean>(false);
 
