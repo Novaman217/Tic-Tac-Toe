@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import type { PlayerStats, StatKey } from './types/game';
 import { Game } from './Components/Game';
-import { Leaderboard } from "./Components/LeaderBoard";
+import { Leaderboard } from "./Components/Leaderboard";
 
 const STORAGE_KEY = 'ttt-leaderboard';
 
